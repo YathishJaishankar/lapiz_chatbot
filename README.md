@@ -142,7 +142,6 @@ lapiz_assessment/
 ❌ "12345678" → Rejected
 ❌ "qjindjioqhri" → Rejected
 ```
-
 ---
 
 ## 🔧 Technical Improvements
@@ -186,17 +185,6 @@ ensure_complete_sentence()
 - **Total Tests**: 24 comprehensive test cases
 - **Success Rate**: 91.7%
 - **Categories Tested**: Invalid input, Yes/No, What is/are, Explain, General
-
-### Category Breakdown
-| Category | Pass Rate |
-|----------|-----------|
-| Invalid Input Rejection | 100% ✅ |
-| Yes/No Questions | 100% ✅ |
-| What is/are Questions | 100% ✅ |
-| General Questions | 100% ✅ |
-| Answer Formatting | 100% ✅ |
-
----
 
 ## 🎓 How It Works (Detailed)
 
@@ -325,13 +313,3 @@ The included `sample_document.txt` covers:
 ✅ **Smart Validation** - handles edge cases gracefully  
 ✅ **Production-Ready** - robust error handling  
 
----
-
-## 📄 License
-
-This project is provided as a technical assessment demonstration.
-
----
-
-**Created for Lapiz Technical Assessment - November 2025**  
-**Framework**: LangChain | **Models**: Hugging Face Transformers | **Purpose**: RAG Chatbot Implementation
