@@ -4,6 +4,9 @@ A **Retrieval-Augmented Generation (RAG)** chatbot that answers questions based 
 
 ---
 
+## Live Link: https://lapiz-chatbot.streamlit.app/
+(But it will be slow due to free hosting using streamlit community cloud)
+
 ## 🚀 Quick Start
 
 ### Installation & Running
